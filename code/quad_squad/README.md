@@ -20,7 +20,6 @@ The device can also be recalibrated without a laptop (hold OK at power-on). See 
 
 ## Versions
 - **v1.1 (current):** screen and button changes only (setup checks, hold timer, rest countdown, confirmation screens, on-device calibration).
-- **v1.0:** used for all verification testing. The force, torque, N·m/kg and LSI calculations are the same in both versions. v1.0 is in this file's commit history.
 
 ## Optional: data output
 With a laptop plugged in, each trial is also printed as CSV over Serial at 57600 baud (bench testing only).
