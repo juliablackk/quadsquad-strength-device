@@ -14,8 +14,10 @@ If you don't have a Duke login, contact the Quad Squad team through this reposit
 ## Photos
 | File | What it shows |
 |---|---|
-| [photo file name] | [e.g. full device on treatment table] |
-| [photo file name] | [e.g. shin pad module and pad pin] |
-| [photo file name] | [e.g. electronics box and screen] |
+| [final_prototype.png](final_prototype.png) | Final aluminum prototype: side view, uprights, angle holes, shin pad module, electronics box |
+| [aluminum_prototype_front_side.png](aluminum_prototype_front_side.png) | Front and side views, locked at 60° |
+| [angle_and_pad_labels.png](angle_and_pad_labels.png) | Angle labels on the upright and pad distance labels (10–17 in) on the arm |
+| [lowfi_prototype_angles.png](lowfi_prototype_angles.png) | Low-fidelity 3D-printed prototype locked at 0°, 30°, 60°, 90° |
+| [lowfi_prototype_labeled.png](lowfi_prototype_labeled.png) | Low-fidelity prototype with components labeled |
 
 Photos do not show any patient faces or personal information.
