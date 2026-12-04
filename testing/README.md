@@ -1,6 +1,6 @@
 # Verification Testing
 
-[Quad_Squad_Testing_Results.xlsx](Quad_Squad_Testing_Results(2).xlsx) has the raw data and calculations for every test, with a Summary tab. Testing was done 11/24/2026 to 12/2/2026 with device code v1.0. Outside testers are listed as Tester 1–3 and Volunteer 5.
+[Quad_Squad_Testing.xlsx](Quad_Squad_Testing).xlsx) has the raw data and calculations for every test, with a Summary tab. Testing was done 11/24/2026 to 12/2/2026 with device code v1.0. Outside testers are listed as Tester 1–3 and Volunteer 5.
 
 ## Results summary
 | Test | Result |
