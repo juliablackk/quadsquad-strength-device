@@ -2,7 +2,9 @@
 
 The device was modeled in Onshape.
 
-**Onshape model (view only):** [paste view-only link]
+**Onshape model - Device (view only):** [https://cad.onshape.com/documents/41d8436def1a08d705727c2f/w/173034380aab9f3fa7f0805f/e/2c30e5a667fc612a6547eab1]
+
+**Onshape model - Electronics Box (view only):** [(https://cad.onshape.com/documents/21ffb04d52ed639ed2756b89/w/9f4ed8962724a6014e0ab69a/e/622ed018583d469ee0fdae06)]
 
 ## Main parts
 | Part | Material | Notes |
