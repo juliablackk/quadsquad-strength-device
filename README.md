@@ -12,7 +12,8 @@ Measures isometric knee extension torque at 0°, 30°, 60° and 90° of knee fle
 | [docs](docs) | User manual (PDF and editable Word version) |
 | [code/quad_squad](code/quad_squad) | Arduino code (`quad_squad.ino`, v1.1) |
 | [electronics](electronics) | Wiring diagram, parts and pin connections |
-| [cad](cad) | Onshape model link and part drawings |
+| [cad](cad) | Onshape model link |
+| [drawings](drawings) | Engineering drawings for each custom part (PDF) |
 | [bom](bom) | Bill of materials and cost |
 | [testing](testing) | Verification test results |
 | [media](media) | Prototype photos and demo video |
