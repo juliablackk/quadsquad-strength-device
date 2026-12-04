@@ -2,11 +2,11 @@
 
 All drawings were exported from the Onshape model (see the [cad](../cad) folder). Materials and quantities for each part are listed in the [bom](../bom) folder. Drawings match device version v1.0 (12/2026).
 
-Each set of drawings comes as one combined PDF with every sheet, plus a separate PDF for each part.
+The drawings are split into two sets: the frame and base (files 00–09) and the electronics enclosure (files 10–14). Each set has one combined PDF with every sheet, followed by a separate PDF for each part.
 
 ## Frame and Base (dimensions in inches)
 
-These files are in this folder. The sit-on base is two layers of 3/4 in plywood, and the other eight parts are 6061 aluminum.
+The sit-on base is two layers of 3/4 in plywood, and the other eight parts are 6061 aluminum.
 
 | File | Sheet | Part | Subsystem | Description |
 |---|---|---|---|---|
@@ -23,14 +23,14 @@ These files are in this folder. The sit-on base is two layers of 3/4 in plywood,
 
 ## Electronics Enclosure (dimensions in millimeters)
 
-These files are in the [electronics_box](electronics_box) folder. The electronics enclosure is 3D printed in PLA and holds the Arduino Uno, LCD keypad shield, HX711 amplifier, power switch, and rechargeable 9V battery. The box and lid each need more than one sheet, so their PDFs have multiple pages.
+The electronics enclosure is 3D printed in PLA and holds the Arduino Uno, LCD keypad shield, HX711 amplifier, power switch, and rechargeable 9V battery. The box and lid each need more than one sheet, so their PDFs have multiple pages.
 
 | File | Sheets | Part | Subsystem | Description |
 |---|---|---|---|---|
-| 00_All_Electronics_Box_Drawings.pdf | 1–7 | All enclosure parts | Force measurement electronics | All seven sheets in one file. |
-| 01_Box_Base.pdf | 1–3 | Box | Force measurement electronics | Main body of the enclosure. Sheet 1: outside views. Sheet 2: inside layout. Sheet 3: sections A-A and B-B. |
-| 02_Box_Door.pdf | 4 | Battery door | Force measurement electronics | Sliding door that closes the battery compartment. |
-| 03_Button_Extender.pdf | 5 | Button extender | Force measurement electronics | Extends a button on the LCD keypad shield up through the lid so it can be pressed from outside the enclosure. |
-| 04_Box_Lid.pdf | 6–7 | Lid | Force measurement electronics | Covers the box and has the LCD screen window and the six labeled button holes. Sheet 6: underside. Sheet 7: outer dimensions and button layout. |
+| 10_All_Electronics_Box_Drawings.pdf | 1–7 | All enclosure parts | Force measurement electronics | All seven sheets in one file. |
+| 11_Box_Base.pdf | 1–3 | Box | Force measurement electronics | Main body of the enclosure. Sheet 1: outside views. Sheet 2: inside layout. Sheet 3: sections A-A and B-B. |
+| 12_Box_Door.pdf | 4 | Battery door | Force measurement electronics | Sliding door that closes the battery compartment. |
+| 13_Button_Extender.pdf | 5 | Button extender | Force measurement electronics | Extends a button on the LCD keypad shield up through the lid so it can be pressed from outside the enclosure. |
+| 14_Box_Lid.pdf | 6–7 | Lid | Force measurement electronics | Covers the box and has the LCD screen window and the six labeled button holes. Sheet 6: underside. Sheet 7: outer dimensions and button layout. |
 
 The wiring diagram is in the [electronics](../electronics) folder. See the Design History File, Section 5.2 (Engineering Drawings and Schematics) and Section 5.5.3 (Manufacturing and Assembly), for how the parts are assembled.
